@@ -65,5 +65,6 @@ Project source code: [https://github.com/jarviscanada/jarvis_data_eng_FredeEmnet
 
 ## Miscellaneous
 - Oracle Cloud Infrastructure 2025 Certified Foundations Associate (2025)
+- Databricks Certified Data Engineer Associate
 - miniature painting
 - Fitness & Strength training
